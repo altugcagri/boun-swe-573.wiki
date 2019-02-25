@@ -1,3 +1,3 @@
-Welcome to the boun-swe-573 wiki!
+# Table of Contents
 
-[Requirements](https://github.com/altugcagri/boun-swe-573/wiki/Requirements)
+* [Requirements](https://github.com/altugcagri/boun-swe-573/wiki/Requirements)
