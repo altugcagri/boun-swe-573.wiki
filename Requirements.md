@@ -95,5 +95,3 @@
 2.3.16. **Users** should be able to take-on a **Learning-Path** of any **Topic**.
 
 2.3.17. **Users** should be able to see results of the **Learning-Path** that they took.
-
-2.3.18. **Users** should be able to repeat a **Questions** if he/she fails.
