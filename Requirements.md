@@ -76,7 +76,7 @@
 
 2.3.7. **Users** should be able to add a **Content** to the **Learning-Path**.
 
-2.3.8. **Users** should be able to edit and delete the existing **Content ** 
+2.3.8. **Users** should be able to edit and delete the existing **Content** 
 
 2.3.9. **Users** should be able to add a **Question** to the **Content**.
 
@@ -84,14 +84,22 @@
 
 2.3.11. **Users** should be able to add choices including n options to the existing **Question**.
 
-2.3.12. **Users** should be able to edit and delete choices .
+2.3.12. **Users** should be able to edit and delete choices.
 
-2.3.13. **Users** should be able to search keywords from **Topic** titles from **Glossary**.
+2.3.13. **Users** should be able to save **Topics** and related **Contents** for future edits.
 
-2.3.14. **Users** should be able to browse and explore any **Topics** through **Glossaries**.. 
+2.3.14. **Users** should be able to edit the saved **Topics** and related **Contents**.
 
-2.3.15. **Users** should be able to follow any other **Users'** **Topics** that they are interested in.
+2.3.15. **Users** should able to publish saved **Topics**.
+ 
+2.3.16. **Users** should be able to search keywords from **Topic** titles from **Glossary**.
 
-2.3.16. **Users** should be able to take-on a **Learning-Path** of any **Topic**.
+2.3.17. **Users** should able to see only published **Topics** from the **Glossary**.
 
-2.3.17. **Users** should be able to see results of the **Learning-Path** that they took.
+2.3.18. **Users** should be able to browse and explore any **Topics** through **Glossaries**.. 
+
+2.3.19. **Users** should be able to enroll only published **Topics** that they are interested in.
+
+2.3.20. **Users** should be able to take-on a **Learning-Path** of any **Topic**.
+
+2.3.21. **Users** should be able to see results of the **Learning-Path** that they took.
